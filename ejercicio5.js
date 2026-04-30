@@ -1,0 +1,8 @@
+// Par o impar: Crea una variable numero y muestra un mensaje indicando si es par o impar usando el operador de residuo (%).
+
+let numero = 7;
+if (numero%2===0){
+    console.log("es par")
+} else {
+        console.log("es impar")
+    }
